@@ -1,0 +1,27 @@
+# Local .terraform directories (Providers matrum modules code)
+**/.terraform/*
+
+# .tfstate files (Ithula sensitive data matrum infra state irukum, Git-ku poga koodathu)
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude all .tfvars files (Unga passwords/secrets leak aagama eruka)
+*.tfvars
+*.tfvars.json
+
+# Override files (Local-ah mattum use panra config)
+_override.tf
+_override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Include override files back if you wish (Optional)
+# !.implement-ignore.tf
+
+# CLI configuration files
+.terraformrc
+terraform.rc
